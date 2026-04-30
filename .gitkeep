@@ -1,0 +1,17 @@
+# Ignore everything
+*
+
+# Except these files
+!.gitignore
+!README.md
+!package.json
+!tsconfig.json
+!tsconfig.build.json
+!nest-cli.json
+!eslint.config.mjs
+!pnpm-lock.yaml
+!src/
+!test/
+!.editorconfig
+!.eslintignore
+!.npmignore
